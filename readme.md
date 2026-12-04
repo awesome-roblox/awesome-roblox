@@ -120,6 +120,7 @@
 
 - [darklua](https://github.com/seaofvoices/darklua) - Transform Lua 5.1 and Roblox Lua scripts using rules.
 - [Lune](https://github.com/lune-org/lune) - A standalone Luau runtime.
+- [Lute](https://github.com/luau-lang/lute) - A standalone Luau runtime for general-purpose programming.
 - [roblox-ts](https://github.com/roblox-ts/roblox-ts) - A TypeScript-to-Luau Compiler for Roblox.
 
 ### Documentation Generators
