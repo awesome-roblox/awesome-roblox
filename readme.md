@@ -119,6 +119,7 @@
 ### Compilers
 
 - [darklua](https://github.com/seaofvoices/darklua) - Transform Lua 5.1 and Roblox Lua scripts using rules.
+- [Lua Virtualizer](https://www.pelock.com/products/lua-virtualizer) - Virtualize and protect Luau/Lua game logic (VM/FSM/weave); [VS Code extension](https://github.com/PELock/Lua-Virtualizer-VSCode-Extension).
 - [Lune](https://github.com/lune-org/lune) - A standalone Luau runtime.
 - [Lute](https://github.com/luau-lang/lute) - A standalone Luau runtime for general-purpose programming.
 - [roblox-ts](https://github.com/roblox-ts/roblox-ts) - A TypeScript-to-Luau Compiler for Roblox.
