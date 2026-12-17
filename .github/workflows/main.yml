@@ -12,4 +12,4 @@ jobs:
         with:
           fetch-depth: 0
       - run: npx awesome-lint
-      - run: '! grep "^- \\[" readme.md | grep "](https://" | grep -v "](https://github.com/"'
+      - run: '! grep "^- \\[" readme.md | grep "](http" | grep -v "](https://github.com/"'
