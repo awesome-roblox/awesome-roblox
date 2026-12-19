@@ -135,6 +135,7 @@
 
 - [selene](https://github.com/Kampfkarren/selene) - A blazing-fast modern Lua linter written in Rust.
 - [StyLua](https://github.com/JohnnyMorganz/StyLua) - An opinionated Lua code formatter.
+- [Plut](https://github.com/XopoIII/Plut) - A static security analyzer that traces client-controlled values from remotes to server state.
 
 ### Open Cloud
 
