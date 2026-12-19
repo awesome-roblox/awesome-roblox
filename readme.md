@@ -69,6 +69,7 @@
 - [Lapis](https://github.com/nezuo/lapis) - A DataStore abstraction library for Roblox.
 - [Lyra](https://github.com/paradoxum-games/lyra) - Advanced player data management with a simple API.
 - [ProfileStore](https://github.com/MadStudioRoblox/ProfileStore) - Periodic DataStore saving solution with session locking.
+- [KeepBlox](https://github.com/XopoIII/KeepBlox) - Session-locked player data profiles on DataStore, compatible with ProfileStore's format and lock protocol.
 
 ### Entity Component System
 
