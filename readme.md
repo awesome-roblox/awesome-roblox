@@ -88,6 +88,7 @@
 - [ByteNet](https://github.com/ffrostfall/ByteNet) - Advanced, modern networking library.
 - [RbxNet](https://github.com/roblox-aurora/rbx-net) - Advanced multi-language networking framework.
 - [Zap](https://github.com/red-blox/zap) - Lightning fast networking solution.
+- [BlinkBlox](https://github.com/XopoIII/BlinkBlox) - A maintained fork of Blink: an IDL compiler for buffer networking whose generated server checks everything a client sends.
 
 ### Open Cloud
 
